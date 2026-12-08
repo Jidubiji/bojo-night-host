@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="BOJO 夜班主理人：一盏夜灯与吧台">
+  <rect x="0" y="0" width="512" height="512" rx="104" fill="#203B31"/>
+  <circle cx="256" cy="232" r="168" fill="#29483C"/>
+  <path d="M256 70v68" stroke="#F3E6C6" stroke-width="15" stroke-linecap="round"/>
+  <path d="M189 163q6-26 35-26h64q29 0 35 26l24 56H165z" fill="#F3E6C6" stroke="#F3E6C6" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M179 232h154l48 87H131z" fill="#F3B75D" opacity=".22"/>
+  <path d="M105 323h302" stroke="#F3E6C6" stroke-width="17" stroke-linecap="round"/>
+  <path d="M139 344v65m234-65v65" stroke="#F3E6C6" stroke-width="13" stroke-linecap="round"/>
+  <path d="M190 279h46l-4 31h-38z" fill="none" stroke="#F3B75D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M274 303h49m-40-15h38" stroke="#F3B75D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M212 380h88" stroke="#F3B75D" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+</svg>

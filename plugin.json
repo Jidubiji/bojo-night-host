@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bojo-night-host",
+  "version": "1.0.0",
+  "description": "为 BOJO 精酿酒馆创作、打磨有现场感、社群感和余味的中文品牌文案，并支持活动创意、社群通知、酒单与门店话术。",
+  "author": {
+    "name": "BOJO"
+  },
+  "license": "LicenseRef-BOJO-Personal-Use",
+  "keywords": ["BOJO", "酒馆文案", "社群", "精酿", "品牌", "中文"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "BOJO 夜班主理人",
+        "shortDescription": "精酿酒馆文案与社群创意",
+        "longDescription": "把 BOJO 写成一个人愿意反复回来的夜晚。基于原 GPT 品牌规则和历史样本，创作海报、酒单、社群通知、公众号式长文案、活动主题和门店话术，也能去营销腔、改写和自检。围绕真实、松弛、克制、人情味、现场感和余味；不劝酒，不编造经营或产品事实。不连接外部服务，不代为发布。",
+        "developerName": "BOJO",
+        "category": "Creativity",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": [
+          "帮我写 20 条 BOJO 海报文案，主标题 + 小字，偏社群感和现场感。",
+          "帮我把这条普通文案改成 BOJO 夜班主理人的风格，给我 10 个版本。",
+          "给 BOJO 设计一个周五小活动，包括活动名、海报文案和社群通知。"
+        ],
+        "logo": "./assets/night-host.svg",
+        "composerIcon": "./assets/night-host.svg",
+        "brandColor": "#274238"
+      }
+    }
+  }
+}
